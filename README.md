@@ -89,15 +89,17 @@ recycling-candidate-ranking-system/
 
 ### 1️⃣ Backend Setup
 
-\`\`\`bash cd backend npm install node index.js Backend runs on:
-http://localhost:5000
+\`\`\`bash 
+cd backend 
+npm install 
+node index.js 
+Backend runs on: http://localhost:5000
 
-### 2️⃣ Frontend Setup cd frontend npm install npm run dev Frontend runs on:
-http://localhost:5173
-
-
-
-
+### 2️⃣ Frontend Setup 
+cd frontend 
+npm install 
+npm run dev 
+Frontend runs on: http://localhost:5173
 
 ------------------------------------------------------------------------
 ### 🔗 API Endpoints 
